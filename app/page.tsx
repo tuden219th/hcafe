@@ -1,4 +1,4 @@
-```tsx
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#e8dcc3] text-[#26382f]">
@@ -476,4 +476,3 @@ export default function Home() {
     </main>
   );
 }
-```
