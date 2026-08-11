@@ -5,7 +5,7 @@ export default function Hero() {
     <section className="relative overflow-hidden border-b-2 border-[#26382f] text-[#e8dcc3]">
       {/* Ảnh thực tế quán */}
       <div
-        className="absolute inset-0 bg-cover bg-center"
+        className="absolute inset-0 bg-contain bg-center bg-no-repeat"
         style={{
           backgroundImage: "url('/images/hcafe-hero.jpg')",
         }}
