@@ -6,7 +6,7 @@ export default function Home() {
     <main className="min-h-screen bg-[#e8dcc3] text-[#26382f]">
       {/* TOP BAR */}
       <div className="bg-[#8b302b] px-4 py-2 text-center text-[11px] font-medium uppercase tracking-[0.25em] text-[#f3e7ce]">
-        HCAFE · MỘT BIỆT THỰ CỔ GIỮA LÒNG HÀ NỘI
+        HCAFE · Cafe biệt thự cổ, sân vườn giữa lòng Hà Nội
       </div>
 
       <Navbar />
@@ -261,7 +261,7 @@ export default function Home() {
             {[
               "Một buổi chiều rất Hà Nội",
               "Cà phê phin và những cuộc trò chuyện",
-              "Những căn biệt thự cũ của Hà Nội",
+              "ở căn biệt thự cũ của Hà Nội",
             ].map((title, index) => (
               <article
                 key={title}
