@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -14,43 +13,69 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "HCafe | Cà phê giữa lòng Hà Nội",
+  metadataBase: new URL("https://hcafe.com.vn"),
+
+  title: {
+    default: "HCafe | Cà phê giữa lòng Hà Nội",
+    template: "%s | HCafe",
+  },
+
   description:
-    "HCafe – một căn biệt thự cổ giữa lòng Hà Nội, nơi thưởng thức cà phê Việt, gặp gỡ và chậm lại.",
+    "HCafe – cà phê biệt thự cổ giữa lòng Hà Nội, nơi thưởng thức cà phê Việt, gặp gỡ và chậm lại.",
+
+  keywords: [
+    "HCafe",
+    "H Cafe",
+    "cà phê Hà Nội",
+    "cafe Hà Nội",
+    "cà phê Phan Bội Châu",
+    "cafe Phan Bội Châu",
+    "cà phê Cửa Nam",
+    "cafe Cửa Nam",
+    "quán cà phê Hà Nội",
+    "biệt thự cổ Hà Nội",
+  ],
+
+  alternates: {
+    canonical: "https://hcafe.com.vn",
+  },
 
   openGraph: {
     title: "HCafe | Cà phê giữa lòng Hà Nội",
     description:
-      "Một căn biệt thự cổ giữa lòng Hà Nội – nơi dành cho cà phê, những cuộc gặp và những khoảng thời gian chậm lại.",
+      "Một căn biệt thự cổ giữa lòng Hà Nội – nơi dành cho cà phê, những cuộc gặp và những khoảng thở.",
+    url: "https://hcafe.com.vn",
     siteName: "HCafe",
     locale: "vi_VN",
     type: "website",
-    images: [
-      {
-        url: "/images/hcafe-logo.png",
-        width: 1200,
-        height: 630,
-        alt: "HCafe – Cà phê giữa lòng Hà Nội",
-      },
-    ],
   },
 
-  twitter: {
-    card: "summary_large_image",
-    title: "HCafe | Cà phê giữa lòng Hà Nội",
-    description:
-      "Một căn biệt thự cổ giữa lòng Hà Nội – nơi dành cho cà phê, những cuộc gặp và những khoảng thời gian chậm lại.",
-    images: ["/images/hcafe-logo.png"],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
+
+  icons: {
+    icon: "/favicon.ico",
   },
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
-    <html
-      lang="vi"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="vi">
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      >
+        {children}
+      </body>
     </html>
   );
 }
