@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hcafe.com.vn"),
+  metadataBase: new URL("https://www.hcafe.com.vn"),
 
   title: {
     default: "HCafe | Cà phê giữa lòng Hà Nội",
@@ -37,14 +37,14 @@ export const metadata: Metadata = {
   ],
 
   alternates: {
-    canonical: "https://hcafe.com.vn",
+    canonical: "https://www.hcafe.com.vn",
   },
 
   openGraph: {
     title: "HCafe | Cà phê giữa lòng Hà Nội",
     description:
       "Một căn biệt thự cổ giữa lòng Hà Nội – nơi dành cho cà phê, những cuộc gặp và những khoảng thở.",
-    url: "https://hcafe.com.vn",
+    url: "https://www.hcafe.com.vn",
     siteName: "HCafe",
     locale: "vi_VN",
     type: "website",

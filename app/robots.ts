@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://hcafe.com.vn/sitemap.xml",
+    sitemap: "https://www.hcafe.com.vn/sitemap.xml",
   };
 }
 
