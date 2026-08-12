@@ -27,9 +27,11 @@ export default function Hero() {
           </p>
 
           <h1 className="max-w-4xl text-6xl font-black uppercase leading-[0.86] tracking-[-0.07em] sm:text-7xl md:text-8xl lg:text-[105px]">
-            <span className="text-[#8f7547]" 
-              > 
-              Biệt thự cổ, </span>
+            <span
+              className="text-[#8f7547] [text-shadow:1px_1px_2px_rgba(0,0,0,0.45)]"
+            >
+              Biệt thự cổ,
+            </span>
             <br />
             sân vườn
             <br />
