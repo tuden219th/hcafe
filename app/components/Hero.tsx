@@ -27,9 +27,11 @@ export default function Hero() {
           </p>
 
           <h1 className="max-w-4xl text-6xl font-black uppercase leading-[0.86] tracking-[-0.07em] sm:text-7xl md:text-8xl lg:text-[105px]">
-            Một biệt
+            <span className="text-[#8f7547]" 
+              > 
+              Biệt thự cổ, </span>
             <br />
-            thự cổ
+            sân vườn
             <br />
             <span className="text-[#b49a67]">giữa lòng</span>
             <br />
@@ -58,7 +60,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="relative flex min-h-[500px] items-end bg-[#b49a67]/90 p-6 lg:min-h-0 lg:p-10">
+        <div className="relative flex min-h-[500px] items-end bg-[#b49a67]/60 p-6 lg:min-h-0 lg:p-10">
           <div className="absolute inset-8 border-2 border-[#26382f]" />
 
           <div className="relative z-10 w-full bg-[#e8dcc3] p-7 text-[#26382f]">

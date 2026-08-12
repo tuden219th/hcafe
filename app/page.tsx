@@ -1,14 +1,12 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import Topbar from "./components/Topbar";
+import Footer from "./components/Footer";
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#e8dcc3] text-[#26382f]">
-      {/* TOP BAR */}
-      <div className="bg-[#8b302b] px-4 py-2 text-center text-[11px] font-medium uppercase tracking-[0.25em] text-[#f3e7ce]">
-        HCAFE · Cafe biệt thự cổ, sân vườn giữa lòng Hà Nội
-      </div>
-
+      <Topbar />
       <Navbar />
       <Hero />
 
@@ -324,59 +322,7 @@ export default function Home() {
       </section>
 
       {/* FOOTER */}
-      <footer className="bg-[#17251f] text-[#e8dcc3]">
-        <div className="mx-auto max-w-7xl px-6 py-12 lg:px-10">
-          <div className="grid gap-10 md:grid-cols-3">
-            <div>
-              <div className="text-4xl font-black uppercase tracking-[-0.08em]">
-                HCAFE
-              </div>
-
-              <p className="mt-4 max-w-xs text-sm leading-6 text-[#a99f8d]">
-                Một biệt thự cổ giữa lòng thủ đô. Nơi cà phê Việt, gặp gỡ và
-                những khoảng chậm cùng hiện diện.
-              </p>
-            </div>
-
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b49a67]">
-                Khám phá
-              </p>
-
-              <div className="mt-5 space-y-3 text-sm">
-                <a href="#story" className="block hover:text-[#b49a67]">
-                  Câu chuyện
-                </a>
-                <a href="#menu" className="block hover:text-[#b49a67]">
-                  Thực đơn
-                </a>
-                <a href="#space" className="block hover:text-[#b49a67]">
-                  Không gian
-                </a>
-                <a href="#journal" className="block hover:text-[#b49a67]">
-                  Bảng tin
-                </a>
-              </div>
-            </div>
-
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b49a67]">
-                Ghé HCafe
-              </p>
-
-              <div className="mt-5 text-sm leading-7 text-[#a99f8d]">
-                <p>Hà Nội, Việt Nam</p>
-                <p>Hotline: —</p>
-                <p>Email: —</p>
-              </div>
-            </div>
-          </div>
-
-          <div className="mt-12 border-t border-[#e8dcc3]/10 pt-6 text-[10px] font-bold uppercase tracking-[0.2em] text-[#716b60]">
-            © 2026 HCafe · Coffee · Heritage · Hanoi
-          </div>
-        </div>
-      </footer>
+      <Footer></Footer>
     </main>
   );
 }
